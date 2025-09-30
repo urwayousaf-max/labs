@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            background-color: rgb(155, 165, 162);
+            margin: 0;
+            padding: 0%;
+        }
+        header {
+           background-color: rgb(98, 98, 112);
+           color:rgb(29, 28, 28);
+           padding: 15px 20px;
+           text-align: center;
+        }
+        nav a {
+            color:blue;
+            margin: 0 15px;
+        }
+        nav a:hover{
+            color: rgb(184, 184, 194);
+        }
+      section {
+           padding: 30px 10px;
+           border-bottom: 1px solid black;
+      }
+      h2{
+        color: rgb(71, 45, 11);
+        text-align: center;
+      }
+      table{
+        border: 1px solid black;
+        text-align:center;
+        border-collapse: collapse;
+      }
+      table,th,td {
+        border: 1px solid black;
+        padding: 8px;
+        text-align: center;
+      }
+      form{
+        background-color: rgb(219, 199, 173);
+        padding: 10px 20px;
+        max-width: 400px;
+        margin: auto;
+      }
+      form,label {
+           padding: 10px 10px ;
+        display: block;
+        text-align: center;
+        }
+      footer{
+        text-align: center;
+        color: black;
+      }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#Services">Services</a>
+            <a href="#Projects">Projects</a>
+            <a href="#Contact">Contact</a>
+        </nav>
+    </header>
+    <section>
+        <h2 id="skills">My skills</h2>
+        <ul>
+            <li>HTML,CSS,JAVASCRIPT</li>
+            <li>MySQL</li>
+            <li>C++ Concepts</li>
+        </ul>
+    </section>
+    <section>
+        <h2 id="education">Education</h2>
+        <table>
+            <tr>
+                <th>Institute</th>
+                <th>Programme</th>
+                <th>Year</th>
+        </tr>
+        <tr>
+            <td>Allied School</td>
+            <td>Pre medical</td>
+            <td>2020</td>
+        </tr>
+        <tr>
+            <td>The Hallmark Clg</td>
+            <td>Pre Engineering</td>
+            <td>2022</td>
+        </tr>
+        <tr>
+            <td>University of haripur</td>
+            <td>Software engineering</td>
+            <td>2022</td>
+        </tr>
+        </table>
+    </section>
+    <section>
+        <h2 id="Services">Services</h2>
+        <ul>
+            <li>Frontend Developer</li>
+            <li>Web Design</li>
+            <li>AI Chatbox</li>
+        </ul>
+    </section>
+    <section>
+        <h2 id="Projects">Projects</h2>
+        <h3>Student Information System</h3>
+
+<p><h4>Store student details (name, roll no, department, marks).</h4>
+
+Add, update, delete, and search records.
+
+Can use C++/Java/Python with a simple text file or database.</p>
+
+<p> <h4>Management System</h4>
+
+Add books, issue/return books, track availability.
+
+Useful for learning CRUD operations (Create, Read, Update, Delete).</p>
+
+<p><h4>Calculator App</h4>
+
+Start with basic arithmetic operations.
+
+Later, extend it to scientific calculator (square root, power, trigonometry).</p>
+
+<p><h4>To-Do List / Task Manager</h4>
+
+Add daily tasks with deadlines.
+
+Mark tasks as complete or pending.
+
+Can be made as a console app or simple website.</p>
+
+<p><h4>Complaint Management System (like for university/hostel)</h4>
+
+Students submit complaints (electricity, internet, water).
+
+Admin can view and update status (pending/resolved).
+
+Good practice for frontend + backend.</p>
+    </section>
+    <section>
+        <h2 id="Contact">Contact</h2>
+        <form>
+            <label>Your Name:</label>
+                <input type="text" name="" id=""><br>
+                <label>Your Email:</label>
+                <input type="email" name="" id=""><br>
+                <label>Message:</label>
+                <textarea name="message" id=""></textarea><br>
+                <button type="submitt">Submitt</button>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2025 My portfolio.All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
